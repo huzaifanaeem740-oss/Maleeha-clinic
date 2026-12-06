@@ -17,12 +17,14 @@ function Services() {
       <section className="service-section">
         <div className="service-media">
         
-        <video
+<video
   src="/video xray.mp4"
   autoPlay
   muted
   loop
   playsInline
+  preload="none"
+  poster="/xray-poster.webp"
   disablePictureInPicture
 />
         </div>
@@ -49,7 +51,7 @@ function Services() {
       {/* BP Check */}
       <section className="service-section reverse">
         <div className="service-media">
-          <img src="/bp.jpg" alt="Blood Pressure Machine" />
+          <img src="/bp.webp" alt="Blood Pressure Machine" />
         </div>
 
         <div className="service-content">

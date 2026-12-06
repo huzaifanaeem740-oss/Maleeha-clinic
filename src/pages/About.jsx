@@ -5,7 +5,7 @@ function About() {
     <div className="about-page">
       {/* Video Hero Section */}
       <section className="about-hero">
-        <img className="about-video" src="/tog.jpg" alt="About Maleeha Clinic" />
+        <img className="about-video" src="/tog.webp" alt="About Maleeha Clinic" />
 
         <div className="about-overlay"></div>
 

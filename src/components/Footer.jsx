@@ -8,7 +8,7 @@ function Footer() {
       <div className="footer-content">
 
         <div className="footer-brand">
-          <img src="/logo.png" alt="Maleeha Clinic Logo" />
+          <img src="/logo.webp" alt="Maleeha Clinic Logo" />
 
           <h2>MALEEHA CLINIC</h2>
 

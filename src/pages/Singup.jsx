@@ -7,7 +7,7 @@ function Signup() {
     <div className="auth-page">
       <div className="auth-card signup-card">
 
-        <img src="/logo.png" alt="Maleeha Clinic" />
+        <img src="/logo.webp" alt="Maleeha Clinic" />
 
         <h2>Create Account</h2>
         <p className="auth-subtitle">

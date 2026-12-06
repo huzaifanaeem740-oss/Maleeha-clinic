@@ -7,21 +7,21 @@ const doctors = [
     id: 1,
     name: "Dr. Kamran",
     qualification: "",
-    image: "/dr1.png",
+    image: "/dr1.webp",
     availability: "Appointment Available",
   },
   {
     id: 2,
     name: "Dr. Mushtaq Soomro",
     qualification: "MBBS, RMP",
-    image: "/dr2.png",
+    image: "/dr2.webp",
     availability: "Appointment Available",
   },
   {
     id: 3,
     name: "Dr. Sughand Memon",
     qualification: "MBBS, FCPS (Medicine), FCPS (Infectious Diseases)",
-    image: "/dr3.png",
+    image: "/dr3.webp",
     availability: "Sunday Only",
   },
 ];
@@ -86,10 +86,14 @@ Clinic: Maleeha Clinic, Hala New
           <div className="doctor-card" key={doctor.id}>
 
             <div className="doctor-image">
-              <img
-                src={doctor.image}
-                alt={doctor.name}
-              />
+             <img
+  src={doctor.image}
+  alt={doctor.name}
+  loading="lazy"
+  decoding="async"
+  width="400"
+  height="500"
+/>
             </div>
 
             <div className="doctor-details">

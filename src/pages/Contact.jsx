@@ -28,10 +28,10 @@ function Contact() {
       {/* HERO WITH 4 IMAGES */}
       <section className="contact-hero">
         <div className="contact-hero-gallery">
-          <img src="/shot1.png" alt="Maleeha Clinic 1" />
-          <img src="/shot2.jfif" alt="Maleeha Clinic 2" />
-          <img src="/shot3.png" alt="Maleeha Clinic 3" />
-          <img src="/shot4.png" alt="Maleeha Clinic 4" />
+          <img src="/shot1.webp" alt="Maleeha Clinic 1" />
+          <img src="/shot2.webp" alt="Maleeha Clinic 2" />
+          <img src="/shot3.webp" alt="Maleeha Clinic 3" />
+          <img src="/shot4.webp" alt="Maleeha Clinic 4" />
         </div>
 
         <div className="contact-hero-overlay"></div>
@@ -47,7 +47,7 @@ function Contact() {
       {/* CLINIC INFO */}
       <section className="contact-main">
         <div className="clinic-photo">
-          <img src="/clinic.png" alt="Maleeha Clinic Outside View" />
+          <img src="/clinic.webp" alt="Maleeha Clinic Outside View" />
         </div>
 
         <div className="clinic-address">

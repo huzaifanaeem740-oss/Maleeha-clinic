@@ -80,10 +80,18 @@ function Home() {
     <div className="home-page">
       {/* ---------- HERO ---------- */}
       <section className="home-hero">
-        <video className="home-video" autoPlay muted loop playsInline>
-          {/* CHANGE: agar alag video chahiye to yahan file ka naam badlein */}
-          <source src="/about.mp4" type="video/mp4" />
-        </video>
+        <video
+  className="home-video"
+  autoPlay
+  muted
+  loop
+  playsInline
+  preload="none"
+  poster="/video-poster.webp"
+  aria-hidden="true"
+>
+  <source src="/about.mp4" type="video/mp4" />
+</video>
         <div className="home-overlay"></div>
 
         <div className="home-hero-content">
@@ -142,7 +150,7 @@ function Home() {
       {/* ---------- ABOUT PREVIEW ---------- */}
       <section className="home-about">
         <div className="home-about-photo">
-          <img src="/clinic.png" alt="Maleeha Clinic Outside View" />
+          <img src="/clinic.webp" alt="Maleeha Clinic Outside View" />
         </div>
 
         <div className="home-about-content">

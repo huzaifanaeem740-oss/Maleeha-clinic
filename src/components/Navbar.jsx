@@ -34,9 +34,13 @@ function Navbar() {
   return (
     <nav className="navbar">
 
-      <div className="nav-logo">
-        <img src="/logo.png" alt="Maleeha Clinic" />
-      </div>
+      <img
+  src="/logo.webp"
+  alt="Maleeha Clinic"
+  width="150"
+  height="60"
+  fetchPriority="high"
+/>
 
       <div className="nav-links">
         <NavLink to="/">HOME</NavLink>

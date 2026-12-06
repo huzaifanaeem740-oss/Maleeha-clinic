@@ -7,7 +7,7 @@ function Login() {
     <div className="auth-page">
       <div className="auth-card">
 
-        <img src="/logo.png" alt="Maleeha Clinic" />
+        <img src="/logo.webp" alt="Maleeha Clinic" />
 
         <h2>Welcome Back!</h2>
         <p className="auth-subtitle">
