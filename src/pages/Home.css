@@ -1,0 +1,605 @@
+.home-page {
+  width: 100%;
+  background: #f5f6f7;
+  overflow-x: hidden;
+}
+
+/* ---------- BUTTONS ---------- */
+.home-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 28px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.home-btn-icon {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.home-btn-dark {
+  background: #374151;
+  color: #ffffff;
+}
+
+.home-btn-dark:hover {
+  background: #1f2937;
+  transform: translateY(-2px);
+}
+
+.home-btn-light {
+  background: #ffffff;
+  color: #1f2937;
+}
+
+.home-btn-light:hover {
+  background: #e5e7eb;
+  transform: translateY(-2px);
+}
+
+.home-btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+
+.home-btn-outline:hover {
+  background: #ffffff;
+  color: #1f2937;
+  transform: translateY(-2px);
+}
+
+/* ---------- COMMON HEADINGS ---------- */
+.home-tag,
+.home-heading span,
+.home-cta span {
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.home-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.home-heading h2 {
+  color: #1f2937;
+  font-size: 36px;
+  margin: 14px 0;
+}
+
+.home-heading p {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.home-center {
+  text-align: center;
+  margin-top: 40px;
+}
+
+/* ---------- SECTION ICON (doctors, cta) ---------- */
+.home-section-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  font-size: 28px;
+}
+
+.home-section-icon-light {
+  background: #ffffff;
+  color: #4b5563;
+  box-shadow: 0 6px 18px rgba(17, 24, 39, 0.1);
+}
+
+.home-section-icon-gold {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid #d1d5db;
+  color: #f3f4f6;
+}
+
+/* ---------- HERO ---------- */
+.home-hero {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 90px); /* 90px = navbar ki height */
+  min-height: 480px;
+  max-height: 760px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: #1f2937;
+  text-align: center;
+}
+
+.home-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
+  z-index: 0;
+}
+
+.home-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 24, 39, 0.6);
+  z-index: 1;
+}
+
+.home-hero-content {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+  padding: 20px;
+}
+
+.home-hero-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  font-size: 30px;
+  backdrop-filter: blur(4px);
+}
+
+.home-hero-tag {
+  font-size: 15px;
+  letter-spacing: 5px;
+  color: #e5e7eb;
+}
+
+.home-hero-content h1 {
+  font-size: clamp(36px, 6vw, 70px);
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin: 18px 0 8px;
+}
+
+.home-hero-place {
+  font-size: 19px;
+  letter-spacing: 6px;
+  color: #e5e7eb;
+}
+
+.home-line {
+  width: 75px;
+  height: 3px;
+  background: #ffffff;
+  opacity: 0.85;
+  margin: 22px auto;
+  border-radius: 3px;
+}
+
+.home-hero-content h3 {
+  font-size: 20px;
+  font-weight: 400;
+  color: #f3f4f6;
+}
+
+.home-hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+/* ---------- INFO STRIP ---------- */
+.home-info {
+  position: relative;
+  z-index: 3;
+  max-width: 1000px;
+  margin: -45px auto 0;
+  padding: 0 25px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.home-info-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 22px 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 8px 25px rgba(17, 24, 39, 0.1);
+}
+
+.home-info-icon {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.home-info-card span {
+  display: block;
+  color: #6b7280;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 4px;
+}
+
+.home-info-card a,
+.home-info-card p {
+  color: #1f2937;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  margin: 0;
+}
+
+/* ---------- ABOUT PREVIEW ---------- */
+.home-about {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 90px 25px;
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.home-about-photo img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 18px;
+  border: 6px solid #ffffff;
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.14);
+}
+
+.home-about-content h2 {
+  color: #1f2937;
+  font-size: 38px;
+  line-height: 1.3;
+  margin: 16px 0;
+}
+
+.home-about-content h2 em {
+  font-style: normal;
+  color: #6b7280;
+}
+
+.home-about-content p {
+  color: #4b5563;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 22px;
+  max-width: 500px;
+}
+
+.home-about-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.home-about-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #1f2937;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.home-about-list li svg {
+  color: #6b7280;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+/* ---------- SERVICES ---------- */
+.home-services {
+  background: #eceef1;
+  padding: 80px 25px;
+}
+
+.home-services-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.home-service-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 32px 22px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(17, 24, 39, 0.06);
+  transition: 0.3s;
+}
+
+.home-service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(17, 24, 39, 0.12);
+}
+
+.home-service-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  font-size: 26px;
+  transition: 0.3s;
+}
+
+.home-service-card:hover .home-service-icon {
+  background: #374151;
+  color: #ffffff;
+}
+
+.home-service-card h3 {
+  color: #1f2937;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.home-service-card p {
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ---------- WHY CHOOSE US ---------- */
+.home-why {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 85px 25px;
+}
+
+.home-why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.home-why-item {
+  text-align: center;
+}
+
+.home-why-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #374151;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 18px;
+  font-size: 27px;
+  box-shadow: 0 6px 16px rgba(55, 65, 81, 0.3);
+}
+
+.home-why-item h3 {
+  color: #1f2937;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.home-why-item p {
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ---------- DOCTORS TEASER ---------- */
+.home-doctors {
+  background: #eceef1;
+  text-align: center;
+  padding: 70px 25px;
+}
+
+.home-doctors h2 {
+  color: #1f2937;
+  font-size: 34px;
+  margin: 14px 0;
+}
+
+.home-doctors p {
+  color: #6b7280;
+  font-size: 14px;
+  margin-bottom: 26px;
+}
+
+/* ---------- CTA ---------- */
+.home-cta {
+  background: #1f2937;
+  text-align: center;
+  padding: 75px 25px;
+}
+
+.home-cta span {
+  color: #d1d5db;
+}
+
+.home-cta h2 {
+  color: #ffffff;
+  font-size: 36px;
+  margin: 16px 0;
+}
+
+.home-cta p {
+  color: #d1d5db;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.home-cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* ---------- LOCATION ---------- */
+.home-location {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 85px 25px;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.home-location-text h2 {
+  color: #1f2937;
+  font-size: 36px;
+  margin: 14px 0;
+}
+
+.home-location-text p {
+  color: #6b7280;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.home-map {
+  display: block;
+  height: 360px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(17, 24, 39, 0.12);
+}
+
+.home-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  pointer-events: none;
+}
+
+/* ---------- TABLET ---------- */
+@media (max-width: 960px) {
+  .home-info {
+    grid-template-columns: 1fr;
+    margin-top: -35px;
+    max-width: 480px;
+  }
+
+  .home-about {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 70px 22px;
+    text-align: center;
+  }
+
+  .home-about-photo img {
+    max-width: 320px;
+    height: 380px;
+    margin: 0 auto;
+  }
+
+  .home-about-content p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .home-about-list {
+    align-items: center;
+  }
+
+  .home-services-grid,
+  .home-why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-location {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 60px 22px;
+  }
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 560px) {
+  .home-hero {
+    min-height: 440px;
+  }
+
+  .home-hero-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+  }
+
+  .home-hero-content h3 {
+    font-size: 17px;
+  }
+
+  .home-heading h2,
+  .home-cta h2,
+  .home-doctors h2,
+  .home-location-text h2 {
+    font-size: 28px;
+  }
+
+  .home-about-content h2 {
+    font-size: 30px;
+  }
+
+  .home-services-grid,
+  .home-why-grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+  }
+
+  .home-about-photo img {
+    max-width: 260px;
+    height: 320px;
+  }
+
+  .home-map {
+    height: 280px;
+  }
+}

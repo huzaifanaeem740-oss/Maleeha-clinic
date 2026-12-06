@@ -1,0 +1,151 @@
+
+.clinic-footer {
+  width: 100%;
+  background: #eeeae0;
+  color: #303a36;
+  padding: 55px 7% 0;
+  border-top: 1px solid #e0dacc;
+}
+
+.footer-content {
+  max-width: 1250px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 35px;
+  padding-bottom: 40px;
+}
+
+/* Brand */
+
+.footer-brand img {
+  width: 125px;
+  height: 85px;
+  object-fit: contain;
+}
+
+.footer-brand h2 {
+  font-size: 22px;
+  letter-spacing: 2px;
+  color: #303a36;
+  margin: 12px 0;
+}
+
+.footer-brand p {
+  color: #696b63;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.footer-brand span {
+  color: #8b7959;
+  font-size: 13px;
+}
+
+/* Social Section */
+
+.footer-social h3 {
+  font-size: 17px;
+  letter-spacing: 3px;
+  color: #303a36;
+  margin-bottom: 10px;
+}
+
+.footer-social p {
+  color: #74746c;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.social-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #aaa18f;
+  border-radius: 50%;
+  color: #46504a;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.social-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.social-icon:hover {
+  background: #46504a;
+  color: #fff;
+  border-color: #46504a;
+  transform: translateY(-5px);
+}
+
+/* Bottom Section */
+
+.footer-bottom {
+  max-width: 1250px;
+  margin: auto;
+  border-top: 1px solid #d7d0c2;
+  padding: 22px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.footer-bottom p {
+  color: #65675f;
+  font-size: 13px;
+}
+
+.designed-by span {
+  color: #8b7959;
+  font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .clinic-footer {
+    padding: 40px 20px 0;
+  }
+
+  .footer-content {
+    gap: 30px;
+  }
+
+  .footer-brand h2 {
+    font-size: 19px;
+  }
+
+  .social-icons {
+    gap: 15px;
+  }
+
+  .footer-bottom {
+    gap: 10px;
+  }
+
+  .footer-bottom p {
+    font-size: 12px;
+  }
+}
